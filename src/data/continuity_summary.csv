@@ -1,0 +1,8 @@
+experiment,metric,value
+water,cases,432
+water,service,426
+water,service_and_reset,285
+chronology,cases,1000
+chronology,naive_mae,74.22
+chronology,short_only_mae,22.76
+chronology,corrected_mae,40.90
