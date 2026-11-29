@@ -1,3 +1,3 @@
 # Independent Research Lab
 
-Public website source repository. The production baseline is being migrated from the verified 61-file deployment. This repository is not yet connected to production.
+Recovered public production source. 61 original source files, independently matched to the production SHA-1 manifest. Static site root: src.

@@ -1,0 +1,13 @@
+storage_capacity_t,forcing,cases,annual_pass,full_gate,overflow_cases
+500,reference,72,34,5,6
+500,favorable,72,0,0,72
+500,crop_shock,72,27,1,0
+600,reference,72,38,6,0
+600,favorable,72,0,0,72
+600,crop_shock,72,27,1,0
+750,reference,72,38,6,0
+750,favorable,72,2,2,70
+750,crop_shock,72,27,1,0
+1000,reference,72,38,6,0
+1000,favorable,72,40,40,20
+1000,crop_shock,72,27,1,0

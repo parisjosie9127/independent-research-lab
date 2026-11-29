@@ -1,0 +1,9 @@
+matched_floor,policy,cases,full_gate,full_service,mean_end_gain,mean_end_storage_months,mean_work_h
+False,control,288,180,240,0.0,2.0,7496743.618771
+False,resilience,288,190,250,0.491706,3.645649,6656524.017965
+False,innovation,288,0,288,0.6,4.0,8204651.623038
+False,balanced,288,142,288,0.6,4.0,7385802.325962
+True,control,288,180,240,0.0,2.0,7496743.618771
+True,resilience,288,190,250,0.491706,3.645649,6656524.017965
+True,innovation,288,204,276,0.5,3.666666,7542335.666344
+True,balanced,288,192,264,0.491725,3.646281,7466445.145635

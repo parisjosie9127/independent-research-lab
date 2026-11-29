@@ -1,0 +1,5 @@
+targets,simulated_probability,analytic_probability
+1,0.025025,0.025
+3,0.07613,0.075
+6,0.14962,0.15
+12,0.30084,0.3

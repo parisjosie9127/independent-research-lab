@@ -1,0 +1,88 @@
+{
+  "program": "CYRENE 100",
+  "completed_batch": "F04",
+  "elapsed_years": 5,
+  "nominal_year_bce": 2996,
+  "status": "conditional reference branch; no physical validation",
+  "selected": {
+    "id": "F04-0100",
+    "area": "inherited",
+    "storage": "sealed",
+    "irrigation": "existing",
+    "trade": "small",
+    "forcing": "reference",
+    "replenish": true,
+    "fuel_policy": "seasonal_efficient",
+    "pass_all": true,
+    "food_reset": true,
+    "fuel_reset": true,
+    "gate": true,
+    "end_grain": 246.35694852485815,
+    "end_pulse": 68.1209186333405,
+    "end_oil": 15.939137775844905,
+    "end_fuel": 241.23400000000004,
+    "min_margin": 26710.66666666667,
+    "total_import": 348.08000000000044,
+    "build_h": 4200,
+    "overflow_t": 0,
+    "maxerr": 1.3642420526593924e-12,
+    "failed_years": ""
+  },
+  "state": {
+    "population": 1000,
+    "houses": 200,
+    "food_t": {
+      "grain": 246.35694852485815,
+      "pulse": 68.1209186333405,
+      "oil": 15.939137775844905
+    },
+    "seed_t": {
+      "grain": 46.080905917983486,
+      "pulse": 15.715560384974149,
+      "oilseed": 1.3354000798914476
+    },
+    "materials_t": {
+      "timber": 15.600000000000037,
+      "earth": 528.0,
+      "stone": 27.0,
+      "clay": 9.600000000000044,
+      "tools": 1.88
+    },
+    "fuel_t": 241.23400000000004,
+    "water_m3": 400.0,
+    "area_ha": {
+      "grain": 265,
+      "pulse": 115,
+      "oilseed": 80
+    },
+    "water_capacity_m3": 400,
+    "storage_capacity_t": 500,
+    "annual_assumed_food_loss": 0.05,
+    "domestic_sources_L_s": [
+      0.65,
+      0.25
+    ],
+    "irrigation_source_L_s": 35,
+    "irrigation_delivery_efficiency": 0.7,
+    "fuel_harvest_cap_t_month": 45,
+    "annual_fuel_demand_t": 530.0585,
+    "monthly_food_import_t": {
+      "grain": 1.5,
+      "pulse": 0.75,
+      "oil": 0.3
+    },
+    "annual_produce_import_t": 36.5,
+    "annual_maintenance_import_t": 19.92,
+    "workforce": 450,
+    "conditional_material_replenishment": true
+  },
+  "unresolved": [
+    "source independence, safe water and nutritional adequacy",
+    "trade access, reciprocal production and actual costs",
+    "storage loss and thermal efficiency unvalidated",
+    "wood harvest ecological sustainability",
+    "drought, interruption, favorable-year capacity overflow and crop shock recovery",
+    "exact parcel and site head unverified"
+  ],
+  "next": "F05 years 6\u201310: compare mechanical power and manual alternatives using a separately bounded source/available head, seasonal duty and workshop costs; retain all foundational constraints; no assumption of free power or labor."
+}
